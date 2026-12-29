@@ -1,0 +1,134 @@
+{
+ "cabin_wide": {
+  "sam_head": {
+   "x": 0.5255,
+   "y_from_bottom": 0.5709,
+   "radius_x_per_0.3m": 0.2121
+  },
+  "sam_hip": {
+   "x": 0.5251,
+   "y_from_bottom": 0.0898,
+   "radius_x_per_0.3m": 0.2083
+  },
+  "hole": {
+   "x": 0.2292,
+   "y_from_bottom": 0.4309,
+   "radius_x_per_0.3m": 0.1843
+  },
+  "window_center": {
+   "x": 0.2319,
+   "y_from_bottom": 0.5589,
+   "radius_x_per_0.3m": 0.1855
+  }
+ },
+ "cabin_sam_close": {
+  "sam_head": {
+   "x": 0.5492,
+   "y_from_bottom": 0.5184,
+   "radius_x_per_0.3m": 0.3422
+  },
+  "sam_hip": {
+   "x": 0.5476,
+   "y_from_bottom": -0.246,
+   "radius_x_per_0.3m": 0.3316
+  },
+  "hole": {
+   "x": -0.0075,
+   "y_from_bottom": 0.3079,
+   "radius_x_per_0.3m": 0.2895
+  },
+  "window_center": {
+   "x": -0.0044,
+   "y_from_bottom": 0.5085,
+   "radius_x_per_0.3m": 0.2926
+  }
+ },
+ "cabin_macro_hole": {
+  "sam_head": {
+   "x": 0.5,
+   "y_from_bottom": 12.6326,
+   "radius_x_per_0.3m": 16.972
+  },
+  "sam_hip": {
+   "x": 0.5,
+   "y_from_bottom": -13.8452,
+   "radius_x_per_0.3m": 9.0194
+  },
+  "hole": {
+   "x": 0.5,
+   "y_from_bottom": 0.5,
+   "radius_x_per_0.3m": 0.9386
+  },
+  "window_center": {
+   "x": 0.5,
+   "y_from_bottom": 1.1696,
+   "radius_x_per_0.3m": 0.9664
+  }
+ },
+ "cabin_macro_window": {
+  "sam_head": {
+   "x": 0.5,
+   "y_from_bottom": 1.2986,
+   "radius_x_per_0.3m": 2.5681
+  },
+  "sam_hip": {
+   "x": 0.5,
+   "y_from_bottom": -6.4384,
+   "radius_x_per_0.3m": 3.4836
+  },
+  "hole": {
+   "x": 0.5,
+   "y_from_bottom": 0.1233,
+   "radius_x_per_0.3m": 0.7437
+  },
+  "window_center": {
+   "x": 0.5,
+   "y_from_bottom": 0.6376,
+   "radius_x_per_0.3m": 0.7351
+  }
+ },
+ "exterior_plane_a": {
+  "sam_head": {
+   "x": -1.518,
+   "y_from_bottom": 0.6262,
+   "radius_x_per_0.3m": 0.0083
+  },
+  "sam_hip": {
+   "x": -1.5152,
+   "y_from_bottom": 0.607,
+   "radius_x_per_0.3m": 0.0083
+  },
+  "hole": {
+   "x": -1.5191,
+   "y_from_bottom": 0.6199,
+   "radius_x_per_0.3m": 0.0083
+  },
+  "window_center": {
+   "x": -1.5199,
+   "y_from_bottom": 0.6257,
+   "radius_x_per_0.3m": 0.0083
+  }
+ },
+ "exterior_plane_b": {
+  "sam_head": {
+   "x": -0.5483,
+   "y_from_bottom": 0.6482,
+   "radius_x_per_0.3m": 0.0069
+  },
+  "sam_hip": {
+   "x": -0.5468,
+   "y_from_bottom": 0.6322,
+   "radius_x_per_0.3m": 0.0069
+  },
+  "hole": {
+   "x": -0.5487,
+   "y_from_bottom": 0.643,
+   "radius_x_per_0.3m": 0.0069
+  },
+  "window_center": {
+   "x": -0.5492,
+   "y_from_bottom": 0.6477,
+   "radius_x_per_0.3m": 0.0069
+  }
+ }
+}
